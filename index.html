@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<meta name="viewport" content="width=device width, initial-scale=1">
+ 
+<!--
+                                      __
+  __  ______  __  _________  ______ _/ /
+ / / / / __ \/ / / / ___/ / / / __ `/ / 
+/ /_/ / / / / /_/ (__  ) /_/ / /_/ / /  
+\__,_/_/ /_/\__,_/____/\__,_/\__,_/_/   
+                                        
+Custom theme by UNUSUAL. Hello there!   
+
+-->
+ 
+ 
+    <meta name="color:background color" content="#ffffff"/>
+    <meta name="image:background image" content=""/>
+    
+    <meta name="image:left image" content=""/>
+    <meta name="image:right image" content=""/>
+    
+    <meta name="color:posts" content="#ffffff"/>
+    <meta name="color:text" content="#000000"/>
+    <meta name="color:link" content="#000000"/>
+    <meta name="color:link hover" content="#ddd"/>
+    <meta name="color:hoverlink text" content="#000000"/>
+    <meta name="color:tooltip color" content="#6b6d6d"/>
+    <meta name="color:title color" content="#000000"/>
+    <meta name="color:blockquote color" content="#000000"/>
+    
+    <meta name="color:scrollbar" content="#6b6d6d"/>
+    <meta name="color:scrollbar bg" content="#ffffff"/>
+    
+    <meta name="color:borders" content="#000000"/>
+    <meta name="select:borders" content="solid" />
+    <meta name="select:borders" content="dashed" />
+    <meta name="select:borders" content="dotted" />
+    <meta name="select:borders" content="double" />
+    
+    <meta name="select:searchbar border" content="solid" />
+    <meta name="select:searchbar border" content="dashed" />
+    <meta name="select:searchbar border" content="dotted" />
+    <meta name="select:searchbar border" content="double" />
+    <meta name="color:searchbar border" content="#dedede"/>
+   
+   
+ 
+    <meta name="image:sidebar image" content=""/>
+   
+    <meta name="text:title text" content="title">
+    <meta name="text:link 1 URL" content="" />
+    <meta name="text:link 1" content="link 1" />
+    <meta name="text:link 2 URL" content="" />
+    <meta name="text:link 2" content="link 2" />
+    <meta name="text:link 3 URL" content="" />
+    <meta name="text:link 3" content="link 3" />
+    <meta name="text:link 4 URL" content="" />
+    <meta name="text:link 4" content="link 4" />
+   
+   
+   
+   
+   
+   
+ 
+<head><title>{Title}</title>
+<link rel="shortcut icon" href="{Favicon}">
+<link rel="alternate" type="application/rss+xml" href="{RSS}">
+{block:Description}<meta name="description" content="{MetaDescription}" />{/block:Description}
+ 
+
+ 
+ 
+<style type="text/css">
+ 
+/* Qualities of the scrollbar */
+
+::-webkit-scrollbar-thumb {
+    height: auto;
+    background-color: {color:scrollbar};
+}
+ 
+::-webkit-scrollbar {
+    height: 4px;
+    width: 10px;
+    padding-right: 2px;
+    background-color: {color:scrollbar bg};
+}
+ 
+/* Background color, font, text size */
+ 
+body {
+    background: {color:background color};
+    background-image: url('{image:background image}');
+    margin: 0px;
+    color: {color:text};
+    font-family: arial;
+    font-size: 10px;
+    line-height: 100%;
+}
+   
+/* Qualities of ALL links (style, color, etc) */
+
+a {
+    text-decoration: none;
+    outline: none;
+    -moz-outline-style: none;
+    color: {color:link};
+}
+ 
+/* Link hover quality (color, style, etc) */
+
+a:hover {
+    font-style: italic;
+    color: {color:link hover};
+    outline: none;
+    -moz-outline-style: none;
+    text-decoration: none;
+}
+ 
+img {
+    border: none;
+}
+ 
+blockquote {
+    padding-left: 5px;
+    border-left: 2px solid {color:blockquote color};
+ 
+}
+ 
+blockquote blockquote {
+    padding-left: 5px;
+    border-left: 2px solid;
+}
+ 
+h1 {
+    font-size: 8px;
+    text-align: left;
+    font-family: arial;
+    letter-spacing: 1px;
+    color: {color:text};
+}
+ 
+h2 {
+    font-size: 8px;
+    font-family: arial;
+    text-align: left;
+    letter-spacing: 1px;
+    color: {color:text};
+}
+ 
+/* WHOLE ENTIRE SIDEBAR positioning (pfp, links, surrounding box) */
+
+#sidebar {
+    width: 250px;
+    height: 250px;
+    border-style: {select:borders};
+    border-width: 2px;
+    border-color: {color:borders};
+    position: fixed;
+    margin-left: 980px;
+}
+ 
+/* Title */
+
+#title {
+    color:{color:title color};
+    font-family: arial;
+    font-size: 16px;
+    text-transform: lowercase;
+    font-weight: bold;
+    letter-spacing: 0px;
+    padding: 4px;
+    margin-top: -20px 0px 0px -485px;
+    position: fixed;
+    text-align: left;
+}
+ 
+/* The "profile picture" image on the sidebar */
+
+#sidebarimage {
+    position: fixed;
+    width: 250px;
+    height: 250px;
+}
+
+#sidebarimage img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+}
+ 
+/* The sidebar links */ 
+
+#links {
+    width: 200px;
+    position: relative;
+    margin-top: 172px 0px 0px 20px;
+    padding: 5px;
+    font-family: arial;
+    text-align: center;
+    word-spacing:1px;
+    font-size:9px;
+    font-weight: bold;
+    display: block;
+    z-index: 999;
+    color:{color:link};
+ 
+}
+ 
+#links a {
+    letter-spacing: 1px;
+    padding: 3px;
+   
+}
+ 
+#links a:hover {
+    color: {color:link hover};
+}
+ 
+/* The "tooltip" / hover link text */
+
+#s-m-t-tooltip {
+    max-width: 300px;
+    padding: 5px 5px 5px 6px;
+    margin: 20px 0px 0px 20px;
+    background-color: {color:tooltip color};
+    font-family: arial;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #ffffff;
+    z-index: 999999999999999999999999999999999999;
+}
+ 
+/* Next page and previous page */ 
+
+#pagination {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    top: 130px;
+    position: relative;
+    text-align: left;
+    letter-spacing: 1px;
+    text-transform: lowercase;
+    font-weight: bold;
+    font-family: arial;
+    font-size: 30px;
+}
+ 
+#pagination a {
+   padding: 0 3px;
+   display: inline-block;
+}
+ 
+ 
+#feed {
+    background-color: {color:posts};
+    padding: 15px;
+    padding-bottom: 0px;
+    width: 350px;
+    height: 700px;
+    margin-left: 500px;
+    margin-top: 40px;
+    margin-bottom: -20px;
+    border-style: {select:borders};
+    border-width: 2px;
+    border-color: {color:borders};
+    overflow: auto;
+    overflow-x: hidden;
+}
+ 
+#post {
+    width:350px;
+    padding-bottom:20px;
+    font-size: 13px;
+}
+ 
+ 
+/* Post info, like via source time posted note count etc */ 
+
+.postinfo {
+    margin-top: 20px;
+    margin-bottom: 1px;
+    margin-left:-12px;
+    padding-bottom: 4px;
+    width: 500px;
+    text-align: left;
+    font-family: arial;
+    text-transform: lowercase;
+    font-size: 10px;
+   
+    }
+ 
+.postinfo a {
+    color:{color:link};
+    }
+   
+.postinfo a:hover {
+    color:{color:link hover};
+    }
+   
+/* Tags */ 
+
+.tags {
+    width: 500px;
+    margin-top: 4px;
+    margin-left:-3px;
+    padding: 2px;
+    font-family: arial;
+    letter-spacing: 0px;
+    font-size: 10px;
+    text-align: left;
+     
+    }
+   
+.tags a {
+    color:{color:text};
+    }
+   
+.tags a:hover {
+    color:{color:link hover};
+    }
+   
+.postnote {
+    width: 500px;
+    margin-top: 40px;
+    font-family: arial;
+    text-transform: lowercase;
+    font-style: normal;
+    letter-spacing: 0px;
+    font-size: 10px;
+    text-align: left;
+  }
+   
+/* Asks */  
+
+#question {
+    font-size: 11px;
+    font-style: none;
+    font-family: arial;
+    letter-spacing: 0px;
+    text-align: left;
+    padding-top: 7px;
+    padding-bottom: 7px;    
+    padding-left: 9px;
+    background: #ffffff;
+    color: #000000 ;
+   
+}
+ 
+#question a{
+    color: #000000;
+   
+}
+
+/* The music player's appearance */
+
+.playercontainer {
+    text-align: left;
+    padding: 10px;
+    padding-left: 0px;
+    background-color: #ffffff;
+    width: 480px;
+}
+
+.musicinfo {
+    padding-top: 7px;
+    padding-left: 50px;
+    color: #000000;
+    text-align: justify;
+}
+
+/* Credit; I'd like for you NOT to remove this, thanks... You can, however, change its appearance to make it more #aesthetic. Keep it visible!! */
+
+#credit {
+    position: fixed;
+    font-size: 25px;
+    color: #000000;
+    font-weight:bold;
+    line-height: 150%;
+    letter-spacing: 2px;
+    right: 10px;
+    bottom: 10px;
+    text-transform: lowercase;
+    text-align: center;
+}
+
+#credit a {
+    letter-spacing: 0px;
+    padding: 3px;
+    color: #000000;
+}
+ 
+#credit a:hover {
+    background: #ffffff;
+    color:{color:link hover};
+}
+
+#left img {
+    position: fixed;
+    z-index: 999;
+    bottom: 400px;
+    left: 150px;
+    max-width: 200px;
+    transform: rotate(20deg);
+}
+
+#right img {
+    position: fixed;
+    z-index: 999;
+    bottom: 600px;
+    right: 150px;
+    max-width: 200px;
+    transform: rotate(20deg);
+}
+
+/* Qualities of all images on the site; this basically just makes it so that things will stay contained within the container and not peek outside of it. */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* The searchbar */
+
+.sfm input {
+
+    background-color: #fff;
+    position: relative;
+    margin-left: 50px;
+    margin-top: 2px;
+    width: 130px;
+    font-size: 10px;
+    color: #000;
+    letter-spacing: 1px;
+    padding: 6px;
+    border: 4px {select:searchbar border} {color:searchbar border};
+    z-index: 99;
+}
+
+{CustomCSS}
+    
+</style></head><body>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script>
+<script src="https://static.tumblr.com/iuw14ew/VSQma1786/jquery.style-my-tooltips.js"></script>
+<script>
+ 
+(function($){
+ 
+$(document).ready(function(){
+ 
+$("a[title]").style_my_tooltips({
+ 
+tip_follows_cursor:true,
+ 
+tip_delay_time:0,
+ 
+tip_fade_speed:20,
+ 
+attribute:"title"
+ 
+});
+ 
+});
+ 
+})(jQuery);
+ 
+</script>  
+
+
+
+<div id="sidebar">
+
+<div id="title">{text:title text}</div>
+ 
+ 
+<div id="sidebarimage"><img src="{image:sidebar image}">
+</div>
+ 
+<div id="links">
+<a href="{text:link 1 URL}">{text:link 1}</a>
+<a href="{text:link 2 URL}">{text:link 2}</a>
+<a href="{text:link 3 URL}">{text:link 3}</a>
+<a href="{text:link 4 URL}">{text:link 4}</a>
+</div>
+
+<form action="/search" method="get" class="sfm" name="theform">
+<input type="text" name="q" value="" id="sf" />
+</form>
+
+
+<div id="pagination">
+{block:Pagination}
+{block:PreviousPage}
+<a href="{PreviousPage}">back</a>
+{/block:PreviousPage}
+ 
+ 
+{block:NextPage}
+<a href="{NextPage}">next</a>
+{/block:NextPage}
+{/block:Pagination}
+</div>
+ 
+</div>
+
+<script>
+// Your playlist goes here!
+window.musicPlayerPlaylist = [
+    {
+        title: "artist title - song title",
+        file: "song.mp3",
+        cover: "albumcover.png"
+    }
+    // Add more songs here!
+];
+</script>
+
+<script src="https://viktor.nekoweb.org/player.js">
+// Electric-tenshi's audio player, edited by me (in accordance with their TOU) and hosted on my site. this is safe to open, edit and do whatever with. Don't remove their credit :]
+</script>
+ 
+<div id="feed">
+    {block:Posts}
+        <div id="post">
+            {block:Text}
+            <h1>{block:Title}
+            <big><big>{Title}</big></big>
+                {/block:Title}</h1>
+                {Body}{/block:Text}
+
+{block:Quote}<big><b>"{Quote}"</b></big>{block:Source}<p></p>— {Source}{/block:Source}{/block:Quote}
+
+{block:Chat}{block:Title}<h1>{Title}</h1>{/block:Title}{block:Lines}{block:Label}<b>{Label}</b>{/block:Label} {Line}<br>{/block:Lines}{/block:Chat}
+ 
+{block:Video}{Video-500}{block:Caption}{Caption}{/block:Caption}{/block:Video}
+ 
+{block:Photo}{LinkOpenTag}<img src="{PhotoURL-500}">{LinkCloseTag}{block:Caption}{Caption}{/block:Caption}{/block:Photo}
+ 
+{block:Photoset}{Photoset-500}{block:Caption}{Caption}{/block:Caption}{/block:Photoset}
+ 
+{block:Link}<h1><a href="{URL}" {Target}>{Name}</a></h1>{block:Description}{Description}{/block:Description}{/block:Link}
+ 
+
+{block:AudioPlayer}
+<div class="playercontainer"> <div style="padding: 5px 0px 5px 5px;width:inherit;background:#fff; border:2px solid #fff; width:30px;overflow:hidden; position:absolute;font-weight:bold;"> {AudioPlayer}</div><div class="musicinfo">{block:TrackName}<span style="#fff">{TrackName}</span>{/block:TrackName}{block:Artist}<br/>{Artist} {/block:Artist}<br>{block:PlayCount}{PlayCountWithLabel}{/block:PlayCount}</div></div>{block:Caption}{Caption}{/block:Caption}{/block:AudioPlayer}
+
+{block:Answer}<div id="question"><span style="font-size:11px;"><font face="arial"><b>{Asker}:<br></b></font> </span>{Question}<span style="text-transform:none;font-size:11px;font-style:none;"><font face="arial">{Answer}</font></span>{/block:Answer}
+ 
+{block:Date}<div class="postinfo"> <a href="{Permalink}">{12Hour}:{Minutes} {AmPm}</a>   {block:NoteCount}+ {NoteCount}{/block:NoteCount}   {block:RebloggedFrom}<a href="{ReblogParentURL}">via</a>{/block:RebloggedFrom}   {block:ContentSource}<a href="{SourceURL}">source</a>{/block:ContentSource}{/block:RebloggedFrom}</div>{/block:Date}
+ 
+{block:HasTags}
+<div class="tags">
+{block:Tags}<a href="{TagURL}">#{Tag}</a>  {/block:Tags}</div>
+{/block:HasTags}
+ 
+<div class="postnote">
+{block:PostNotes}{PostNotes}{/block:PostNotes}
+</div>
+</div>
+{/block:Posts}
+ 
+</div></div></div></div>
+</div>
+
+<div id="left">
+<img src="{image:left image}">
+</div>
+
+<div id="right">
+<img src="{image:right image}">
+</div>
+ 
+<div id="credit"><a href="https://unusual.tumblr.com/" title="With love...">🦋</a></div>
+ 
+</body>
+</html>
